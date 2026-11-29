@@ -32,7 +32,7 @@ export function Footer() {
             {quoteCta.label}
           </ButtonLink>
         </div>
-        <Lockup tone="ink" className="col-span-12 mt-16 w-full max-w-md" />
+        <Lockup className="col-span-12 mt-16 w-full max-w-md" />
         <div className="col-span-12 flex flex-wrap justify-between gap-4 text-small text-footer-muted">
           <p>
             © <CurrentYear /> {site.legalName}. {company.registeredIn}, company no. {company.companyNumber}.

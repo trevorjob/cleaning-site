@@ -130,7 +130,7 @@ export function MobileMenu() {
             transition={{ duration: 0.5, ease: EASE, delay: 0.4 }}
             className="px-gutter pb-10"
           >
-            <Lockup tone="ink" decorative className="w-full max-w-64" />
+            <Lockup decorative className="w-full max-w-64" />
             <Link href={quoteCta.href} onClick={() => setIsOpen(false)} className={buttonClasses("brass", "mt-8 w-full")}>
               {quoteCta.label}
             </Link>

@@ -42,3 +42,4 @@ next-env.d.ts
 /.originals
 .taste-skill/
 .playwright-cli/
+/client-previews
