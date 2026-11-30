@@ -7,7 +7,6 @@ import { useEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent }
 import { createPortal } from "react-dom";
 import { nav, quoteCta, site } from "@/content/site";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
-import { Lockup } from "@/components/brand/Lockup";
 import { buttonClasses } from "@/components/ui/Button";
 import { CloseIcon, HouseIcon, MenuIcon } from "./icons";
 
@@ -130,8 +129,7 @@ export function MobileMenu() {
             transition={{ duration: 0.5, ease: EASE, delay: 0.4 }}
             className="px-gutter pb-10"
           >
-            <Lockup decorative className="w-full max-w-64" />
-            <Link href={quoteCta.href} onClick={() => setIsOpen(false)} className={buttonClasses("brass", "mt-8 w-full")}>
+            <Link href={quoteCta.href} onClick={() => setIsOpen(false)} className={buttonClasses("brass", "w-full")}>
               {quoteCta.label}
             </Link>
           </motion.div>

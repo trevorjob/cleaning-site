@@ -29,7 +29,7 @@
 
   --spacing-gutter: clamp(16px, 2vw, 28px);
   --spacing-gap: clamp(12px, 2vw, 28px);
-  --spacing-section: clamp(120px, 14vw, 220px);
+  --spacing-section: clamp(72px, 8vw, 128px);
 
   --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
